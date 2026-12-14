@@ -18,3 +18,5 @@ I am quite the chronic vibecoder. Almost all of my projects are heavily AI-assis
 - **Hardware & Systems:** Robotics, mechatronics, embedded (ESP32), RISC-V & computer architecture
 - **Foundations:** Mathematics & low-level systems engineering
 <!-- my english at the beginning is purposefully bad, and yes, this had to be a comment, gemini said so -->
+<!-- i'll maybe add more comments -->
+<!-- i've always wondered, isn't rust rusty? -->

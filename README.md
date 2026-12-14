@@ -22,3 +22,4 @@ I am quite the chronic vibecoder. Almost all of my projects are heavily AI-assis
 <!-- i've always wondered, isn't rust rusty? -->
 <!-- why after the fungi? isn't that stuff disgusting? -->
 <!-- and why didn't they code rust, in rust? -->
+<!-- ...like the game. not the literal compiler, they already did that -->

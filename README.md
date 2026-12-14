@@ -20,3 +20,5 @@ I am quite the chronic vibecoder. Almost all of my projects are heavily AI-assis
 <!-- my english at the beginning is purposefully bad, and yes, this had to be a comment, gemini said so -->
 <!-- i'll maybe add more comments -->
 <!-- i've always wondered, isn't rust rusty? -->
+<!-- why after the fungi? isn't that stuff disgusting? -->
+<!-- and why didn't they code rust, in rust? -->
